@@ -1,0 +1,72 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 2.5rem 0;
+  color: var(--color-text-light);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 4rem;
+}
+
+.logo {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  letter-spacing: 0.15em;
+  font-weight: 500;
+}
+
+.nav {
+  display: flex;
+  gap: 3rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+.nav a {
+  position: relative;
+  padding-bottom: 0.2rem;
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-text-light);
+  transition: width 0.3s ease;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+}
+
+.bookBtn {
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  padding: 0.5rem 0;
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    display: none;
+  }
+  .container {
+    padding: 0 2rem;
+  }
+}
