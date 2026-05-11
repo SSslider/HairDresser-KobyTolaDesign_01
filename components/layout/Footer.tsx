@@ -17,11 +17,11 @@ export default function Footer() {
         <div className={styles.bottomBar}>
           <div className={styles.infoCol}>
             <span className={styles.label}>כתובת</span>
-            <span className={styles.value}>רחוב הרצל 1, תל אביב</span>
+            <span className={styles.value}>קריית חיים , רחוב הקיבוצים 10</span>
           </div>
           <div className={styles.infoCol}>
             <span className={styles.label}>יצירת קשר</span>
-            <span className={styles.value}>050-1234567 | info@rafael-hair.co.il</span>
+            <span className={styles.value}>052-5414214 | info@rafael-hair.co.il</span>
           </div>
           <div className={styles.infoCol}>
             <span className={styles.label}>שעות פעילות</span>
